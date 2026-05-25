@@ -1,0 +1,20 @@
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.csproj.AssemblyReference.cache
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.FrmCalculadora.resources
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.Properties.Resources.resources
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.csproj.GenerateResource.cache
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.csproj.CoreCompileInputs.cache
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\bin\Debug\apCalculadora.exe.config
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\bin\Debug\apCalculadora.exe
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\bin\Debug\apCalculadora.pdb
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.exe
+Z:\2o ano\Estruturas de Rabos\Projetos\Projeto 3\apCalculadora\obj\Debug\apCalculadora.pdb
+C:\Users\HNL\Desktop\apCalculadora\bin\Debug\apCalculadora.exe.config
+C:\Users\HNL\Desktop\apCalculadora\bin\Debug\apCalculadora.exe
+C:\Users\HNL\Desktop\apCalculadora\bin\Debug\apCalculadora.pdb
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.csproj.AssemblyReference.cache
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.FrmCalculadora.resources
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.Properties.Resources.resources
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.csproj.GenerateResource.cache
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.csproj.CoreCompileInputs.cache
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.exe
+C:\Users\HNL\Desktop\apCalculadora\obj\Debug\apCalculadora.pdb
